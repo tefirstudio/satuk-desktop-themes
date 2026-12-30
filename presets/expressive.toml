@@ -1,0 +1,43 @@
+schema = 1
+
+[theme]
+name = "expressive"
+
+[colors]
+background = "#1a1023"
+surface = "#241631"
+text = "#f5f0ff"
+text-muted = "#b7a6cc"
+accent = "#c47fff"
+accent-text = "#170b24"
+border = "#45305e"
+focus = "#ffd166"
+danger = "#ff5c8a"
+
+[type]
+scale = 1.05
+family = "system"
+weight = "medium"
+
+[spacing]
+unit = 8
+gaps = 10
+outer-gaps = 12
+panel-height = 40
+
+[shape]
+radius = 16
+border-width = 2
+
+[motion]
+duration-ms = 400
+allowed = true
+reduced = false
+
+[overrides]
+profile = "expressive"
+gaps = 10
+radius = 16
+motion = "full"
+blur = true
+shadows = true
