@@ -1,0 +1,43 @@
+schema = 1
+
+[theme]
+name = "balanced"
+
+[colors]
+background = "#171922"
+surface = "#20232e"
+text = "#d5dae6"
+text-muted = "#9aa2b5"
+accent = "#7aa2f7"
+accent-text = "#10131c"
+border = "#3a4054"
+focus = "#e0af68"
+danger = "#f7768e"
+
+[type]
+scale = 1.0
+family = "system"
+weight = "regular"
+
+[spacing]
+unit = 4
+gaps = 6
+outer-gaps = 8
+panel-height = 32
+
+[shape]
+radius = 8
+border-width = 1
+
+[motion]
+duration-ms = 120
+allowed = true
+reduced = false
+
+[overrides]
+profile = "balanced"
+gaps = 6
+radius = 8
+motion = "system"
+blur = false
+shadows = true

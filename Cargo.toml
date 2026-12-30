@@ -1,0 +1,24 @@
+[package]
+name = "satuk-desktop-themes"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Versioned theme presets, resolution, store lifecycle and portable packs for Satuk Desktop"
+
+[lib]
+name = "satukthemes"
+path = "src/lib.rs"
+
+[[bin]]
+name = "satuk-themes"
+path = "src/main.rs"
+
+[dependencies]
+satuk-desktop-core = { git = "https://github.com/tefirstudio/satuk-desktop-core.git", rev = "f68153a9a4f30d1c1549eeaff2d2e4d260149804" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+toml_edit = { version = "0.25", default-features = false, features = ["parse", "display"] }
+
+[lints.rust]
+unsafe_code = "forbid"

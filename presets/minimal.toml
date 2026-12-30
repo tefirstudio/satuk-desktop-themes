@@ -1,0 +1,44 @@
+schema = 1
+
+[theme]
+name = "minimal"
+
+[colors]
+background = "#101216"
+surface = "#171a20"
+text = "#e8eaed"
+text-muted = "#b6bcc6"
+accent = "#3584e4"
+accent-text = "#0b1220"
+border = "#2a2f3a"
+focus = "#e5a50a"
+danger = "#e62d42"
+
+[type]
+scale = 1.0
+family = "system"
+weight = "regular"
+
+[spacing]
+unit = 2
+gaps = 0
+outer-gaps = 0
+panel-height = 30
+
+[shape]
+radius = 0
+border-width = 1
+
+[motion]
+duration-ms = 0
+allowed = false
+reduced = false
+
+[overrides]
+layout = "split"
+profile = "minimal"
+gaps = 0
+radius = 0
+motion = "none"
+blur = false
+shadows = false
